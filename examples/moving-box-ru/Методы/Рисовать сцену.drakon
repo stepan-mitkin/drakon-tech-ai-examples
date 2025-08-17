@@ -1,0 +1,32 @@
+{
+    "type": "drakon",
+    "items": {
+        "1": {
+            "type": "end"
+        },
+        "2": {
+            "type": "branch",
+            "branchId": 0,
+            "one": "3"
+        },
+        "3": {
+            "type": "action",
+            "one": "4",
+            "content": "залить прямоугольник\n\tлево=0\n\tверх=0\n\tширина=Конфиг.ширина\n\tвысота=Конфиг.высота\n\tцвет: белый"
+        },
+        "4": {
+            "type": "action",
+            "one": "1",
+            "content": "залить прямоугольник\n\tлево=x\n\tверх=y\n\tширина=Конфиг.ширина кубика\n\tвысота=Конфиг.высота кубика\n\tцвет: темно-синий"
+        }
+    },
+    "keywords": {
+        "function": false,
+        "machine": false,
+        "async": false,
+        "export": false,
+        "algoprop": false,
+        "lazy": false
+    },
+    "params": "контекст холста"
+}

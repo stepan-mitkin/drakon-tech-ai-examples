@@ -1,0 +1,32 @@
+Сгенерируй класс GameLib.
+Переведи все идентификаторы на английский.
+
+Закрытые поля класса:
+ширина = 0
+высота = 0
+холст = undefined
+прошлый раз = 0
+сейчас = 0
+
+Открытые поля класса:
+логика
+
+Публичные методы:
+Запросить анимацию
+Обновить сцену
+Создать холст
+Щелчок
+
+
+Формат:
+window.className = function() {
+    var privateField = 0
+    function publicMethod() {
+
+    }
+    var self = {
+        publicField: 0,
+        publicMethod: publicMethod
+    }
+    return self
+};

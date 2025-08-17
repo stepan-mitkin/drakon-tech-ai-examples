@@ -1,0 +1,83 @@
+{
+    "items": {
+        "1": {
+            "ordinal": 0,
+            "content": "<p>Описание проекта</p>",
+            "type": "idea",
+            "parent": "root",
+            "treeType": "treeview"
+        },
+        "2": {
+            "ordinal": 1,
+            "content": "<p>Глобальные объекты</p>",
+            "type": "idea",
+            "parent": "root",
+            "treeType": "treeview"
+        },
+        "4": {
+            "ordinal": 2,
+            "content": "<p>Стиль JavaScript — как у Крокфорда, без ключевых слов class, new и this. Вместо null используй undefined.</p>",
+            "type": "idea",
+            "treeType": "treeview",
+            "parent": "1"
+        },
+        "5": {
+            "ordinal": 0,
+            "content": "<p>Сгенерируй два файла:</p><ul><li>HTML-страничка</li><li>JavaScript-файл: lift.js</li></ul>",
+            "type": "idea",
+            "parent": "1",
+            "treeType": "treeview"
+        },
+        "6": {
+            "ordinal": 1,
+            "content": "<p>HTML-страничка:</p><ul><li>title: ИИ-автоматы</li><li>lang: ru</li><li>description: Демо с конечными автоматами, сгенерированными искусственным интеллектом</li><li>На страничке будет элемент canvas</li><li>Страничка будет ссылаться на JavaScript-файл.</li><li>В JavaScript-файле будет логика приложения.</li></ul>",
+            "type": "idea",
+            "parent": "1",
+            "treeType": "treeview"
+        },
+        "7": {
+            "ordinal": 3,
+            "content": "<p>Не используй сторонние библиотеки.</p>",
+            "type": "idea",
+            "parent": "1",
+            "treeType": "treeview"
+        },
+        "8": {
+            "ordinal": 0,
+            "content": "<p>лифт: объект типа Лифт: анимация=запросить анимацию</p>",
+            "type": "idea",
+            "parent": "2",
+            "treeType": "treeview"
+        },
+        "9": {
+            "ordinal": 1,
+            "content": "<p>визуальные кнопки: массив элементов типа \"Кнопка интерфейса\"</p>",
+            "type": "idea",
+            "treeType": "treeview",
+            "parent": "2"
+        },
+        "10": {
+            "type": "idea",
+            "content": "<p>ширина сцены: число</p><p>высота сцены: число</p>",
+            "parent": "2",
+            "treeType": "treeview",
+            "ordinal": 2
+        },
+        "11": {
+            "ordinal": 3,
+            "content": "<p>анимация запрошена = нет</p>",
+            "type": "idea",
+            "treeType": "treeview",
+            "parent": "2"
+        },
+        "13": {
+            "ordinal": 4,
+            "content": "<p>прошлый раз = 0</p>",
+            "type": "idea",
+            "parent": "2",
+            "treeType": "treeview"
+        }
+    },
+    "type": "graf",
+    "id": "Главная.graf"
+}

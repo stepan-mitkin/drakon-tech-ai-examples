@@ -1,0 +1,29 @@
+Сгенерируй класс MovingBox.
+Переведи все идентификаторы на английский.
+
+Закрытые поля класса:
+x = 0
+y = 0
+
+Открытые поля класса:
+движок = undefined
+
+Публичные методы:
+Запустить снова
+Обновить
+Рисовать сцену
+Щелчок
+
+
+Формат:
+window.className = function() {
+    var privateField = 0
+    function publicMethod() {
+
+    }
+    var self = {
+        publicField: 0,
+        publicMethod: publicMethod
+    }
+    return self
+};

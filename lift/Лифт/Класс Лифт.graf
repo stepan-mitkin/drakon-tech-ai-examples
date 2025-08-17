@@ -1,0 +1,133 @@
+{
+    "items": {
+        "1": {
+            "ordinal": 0,
+            "content": "<p>Свойства</p>",
+            "type": "idea",
+            "parent": "root",
+            "treeType": "treeview"
+        },
+        "2": {
+            "ordinal": 1,
+            "content": "<p>Функции</p>",
+            "type": "idea",
+            "parent": "root",
+            "treeType": "treeview"
+        },
+        "3": {
+            "ordinal": 0,
+            "content": "<p>Автомат двери</p>",
+            "w": 160,
+            "type": "idea",
+            "parent": "1",
+            "treeType": "treeview"
+        },
+        "4": {
+            "ordinal": 1,
+            "content": "<p>Автомат кабина</p>",
+            "type": "idea",
+            "treeType": "treeview",
+            "parent": "1"
+        },
+        "5": {
+            "ordinal": 0,
+            "content": "<p>Состояния</p><ul><li>закрыты (начальное)</li><li>открываются</li><li>закрываются</li><li>открыты</li></ul>",
+            "type": "idea",
+            "treeType": "treeview",
+            "parent": "3"
+        },
+        "6": {
+            "ordinal": 0,
+            "content": "<p>Состояния:</p><ul><li>стоит на пути вверх (начальное)</li><li>едет вверх</li><li>стоит на пути вниз</li><li>едет вниз</li></ul>",
+            "type": "idea",
+            "parent": "4",
+            "treeType": "treeview"
+        },
+        "7": {
+            "ordinal": 2,
+            "content": "<p>Мотор дверей, автомат Мотор:</p><ul><li>цель = 0</li><li>скорость = задаётся извне</li><li>слушатель = события дверей</li><li>анимация = анимация</li></ul>",
+            "type": "idea",
+            "parent": "1",
+            "treeType": "treeview"
+        },
+        "8": {
+            "ordinal": 3,
+            "content": "<p>Мотор кабины, автомат Мотор:</p><ul><li>цель = уровень 1 этажа</li><li>скорость = задаётся извне</li><li>слушатель = события кабины</li><li>анимация = анимация</li></ul>",
+            "type": "idea",
+            "parent": "1",
+            "treeType": "treeview"
+        },
+        "9": {
+            "ordinal": 4,
+            "content": "<p>Этажи: массив (Логический этаж)</p>",
+            "type": "idea",
+            "parent": "1",
+            "treeType": "treeview"
+        },
+        "10": {
+            "ordinal": 5,
+            "content": "<p>Количество этажей, число, задаётся извне</p>",
+            "type": "idea",
+            "parent": "1",
+            "treeType": "treeview"
+        },
+        "11": {
+            "ordinal": 6,
+            "content": "<p>Ширина дверей, число, задаётся извне</p>",
+            "type": "idea",
+            "parent": "1",
+            "treeType": "treeview"
+        },
+        "12": {
+            "ordinal": 7,
+            "content": "<p>Номер первого этажа = 1</p>",
+            "type": "idea",
+            "parent": "1",
+            "treeType": "treeview"
+        },
+        "13": {
+            "ordinal": 8,
+            "content": "<p>Высота этажа: число, задаётся извне</p>",
+            "type": "idea",
+            "parent": "1",
+            "treeType": "treeview"
+        },
+        "14": {
+            "ordinal": 0,
+            "content": "<p>Уровень этажа: высота этажа × (номер этажа - 1)</p>",
+            "type": "idea",
+            "treeType": "treeview",
+            "parent": "2"
+        },
+        "15": {
+            "ordinal": 9,
+            "content": "<p>Текущий этаж, число, в начале = 1</p>",
+            "type": "idea",
+            "parent": "1",
+            "treeType": "treeview"
+        },
+        "16": {
+            "ordinal": 10,
+            "content": "<p>Целевой этаж, число</p>",
+            "type": "idea",
+            "parent": "1",
+            "treeType": "treeview"
+        },
+        "17": {
+            "ordinal": 11,
+            "content": "<p>Таймер дверей</p><p>Для реализации таймера применить setTimeout/clearTimeout</p>",
+            "type": "idea",
+            "treeType": "treeview",
+            "parent": "1"
+        },
+        "18": {
+            "type": "idea",
+            "content": "<p>анимация, задается извне</p>",
+            "parent": "1",
+            "treeType": "treeview",
+            "ordinal": 12
+        }
+    },
+    "type": "graf",
+    "id": "Класс Лифт.graf"
+}

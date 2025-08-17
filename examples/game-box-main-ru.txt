@@ -1,0 +1,27 @@
+Сгенерируй HTML и JS файлы.
+
+В HTML-файле должен быть пустой элемент div с идентификатором "main-canvas".
+HTML-файл должен включать:
+meta-тег "viewport" для подержки мобильных устройств
+цвет фона документа: серый
+стиль box-sizing: border-box; для всех элементов
+script-тег: gamelib.js
+script-тег: movingbox.js
+script-тег: main.js
+
+В JS-файле выполни следующий код:
+window.Config = создай объект конфигурации
+ширина: 300
+высота: 600
+ширина кубика: 50
+высота кубика: 20
+скорость: 100
+
+var logic = MovingBox()
+var engine = GameLib()
+engine.createCanvas(ширина, высота)
+logic.engine = engine
+engine.logic = logic
+engine.Обновить сцену()
+
+Оберни весь код в IIFE-выражение

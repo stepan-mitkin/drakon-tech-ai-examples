@@ -1,0 +1,57 @@
+{
+    "type": "drakon",
+    "items": {
+        "1": {
+            "type": "end"
+        },
+        "2": {
+            "type": "branch",
+            "branchId": 0,
+            "one": "8"
+        },
+        "3": {
+            "type": "action",
+            "one": "4",
+            "content": "корневой элемент = найди элемент по идентификатору(\"main-canvas\")"
+        },
+        "4": {
+            "type": "action",
+            "one": "5",
+            "content": "холст = создай элемент canvas()"
+        },
+        "5": {
+            "type": "action",
+            "one": "7",
+            "content": "холст.ширина = ширина * device pixel ratio\nхолст.высота = высота * device pixel ratio\nхолст.style.height = высота + \"px\"\nхолст.style.width = ширина + \"px\""
+        },
+        "6": {
+            "type": "action",
+            "one": "9",
+            "content": "добавь холст в дочерние элементы корневого элемента"
+        },
+        "7": {
+            "type": "action",
+            "one": "6",
+            "content": "удали все содержание корневого элемента"
+        },
+        "8": {
+            "type": "action",
+            "one": "3",
+            "content": "запомни ширину и высоту в полях класса"
+        },
+        "9": {
+            "type": "action",
+            "one": "1",
+            "content": "Привязать событие click холста к методу Щелчок"
+        }
+    },
+    "keywords": {
+        "function": false,
+        "machine": false,
+        "async": false,
+        "export": false,
+        "algoprop": false,
+        "lazy": false
+    },
+    "params": "ширина\nвысота"
+}

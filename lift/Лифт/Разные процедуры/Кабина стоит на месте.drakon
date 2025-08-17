@@ -1,0 +1,37 @@
+{
+  "items": {
+    "1": {
+      "type": "end"
+    },
+    "2": {
+      "type": "branch",
+      "one": "3",
+      "branchId": 0
+    },
+    "3": {
+      "content": "Состояние кабины == стоит на пути вверх",
+      "flag1": 1,
+      "type": "question",
+      "two": "4",
+      "one": "5"
+    },
+    "4": {
+      "content": "Состояние кабины == стоит на пути вниз",
+      "flag1": 1,
+      "type": "question",
+      "one": "5",
+      "two": "6"
+    },
+    "5": {
+      "type": "action",
+      "content": "Вернуть да",
+      "one": "1"
+    },
+    "6": {
+      "type": "action",
+      "content": "Вернуть нет",
+      "one": "1"
+    }
+  },
+  "type": "drakon"
+}

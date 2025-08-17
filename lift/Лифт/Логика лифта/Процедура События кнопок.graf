@@ -1,0 +1,66 @@
+{
+    "items": {
+        "1": {
+            "type": "idea",
+            "content": "<p>Каждый сценарий исключает остальные.</p>",
+            "parent": "root",
+            "treeType": "treeview",
+            "ordinal": 0
+        },
+        "2": {
+            "type": "idea",
+            "content": "<p>Сценарии</p>",
+            "parent": "root",
+            "treeType": "treeview",
+            "ordinal": 1
+        },
+        "3": {
+            "type": "idea",
+            "content": "<p>Двери закрываются, вызвали тот же этаж, двери открываются</p>",
+            "parent": "2",
+            "treeType": "treeview",
+            "ordinal": 0
+        },
+        "4": {
+            "type": "idea",
+            "content": "<p>Двери закрыты, вызвали на другой этаж, лифт поехал</p>",
+            "parent": "2",
+            "treeType": "treeview",
+            "ordinal": 1
+        },
+        "5": {
+            "type": "idea",
+            "content": "<p>Лифт движется вниз, лифт вызвали, целевой этаж поменялся на более близкий</p>",
+            "parent": "2",
+            "treeType": "treeview",
+            "ordinal": 2
+        },
+        "6": {
+            "type": "idea",
+            "content": "<p>Лифт движется вверх, лифт вызвали, целевой этаж поменялся на более близкий</p>",
+            "parent": "2",
+            "treeType": "treeview",
+            "ordinal": 3
+        },
+        "7": {
+            "type": "idea",
+            "content": "<p>Двери открыты, лифт вызывали на другой этаж, двери закрываются</p>",
+            "parent": "2",
+            "treeType": "treeview",
+            "ordinal": 4
+        },
+        "8": {
+            "type": "idea",
+            "content": "<p>Иначе: ничего не делать</p>",
+            "parent": "2",
+            "treeType": "treeview",
+            "ordinal": 5
+        },
+        "root": {
+            "treeType": "treeview",
+            "type": "header"
+        }
+    },
+    "type": "graf",
+    "id": "Процедура События кнопок.graf"
+}

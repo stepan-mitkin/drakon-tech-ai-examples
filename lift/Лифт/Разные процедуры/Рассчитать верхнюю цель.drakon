@@ -1,0 +1,94 @@
+{
+  "items": {
+    "1": {
+      "type": "end"
+    },
+    "2": {
+      "branchId": 1,
+      "content": "Найти кнопку вверх",
+      "one": "4",
+      "type": "branch"
+    },
+    "3": {
+      "type": "loopend",
+      "one": "9"
+    },
+    "4": {
+      "type": "loopbegin",
+      "content": "Для всех этажей снизу вверх",
+      "one": "5"
+    },
+    "5": {
+      "content": "Уровень этажа выше, чем текущее значение мотора кабины",
+      "flag1": 1,
+      "type": "question",
+      "two": "3",
+      "one": "6"
+    },
+    "6": {
+      "content": "Нажата кнопка вверх",
+      "flag1": 1,
+      "type": "question",
+      "two": "16",
+      "one": "7"
+    },
+    "7": {
+      "type": "action",
+      "content": "Вернуть номер этажа",
+      "one": "3"
+    },
+    "8": {
+      "branchId": 3,
+      "content": "Цель не найдена",
+      "one": "15",
+      "type": "branch"
+    },
+    "9": {
+      "branchId": 2,
+      "content": "Найти кнопку вниз",
+      "one": "11",
+      "type": "branch"
+    },
+    "10": {
+      "type": "loopend",
+      "one": "8"
+    },
+    "11": {
+      "type": "loopbegin",
+      "content": "Для всех этажей сверху вниз",
+      "one": "12"
+    },
+    "12": {
+      "content": "Уровень этажа выше, чем текущее значение мотора кабины",
+      "flag1": 1,
+      "type": "question",
+      "one": "13",
+      "two": "10"
+    },
+    "13": {
+      "content": "Нажата кнопка вниз",
+      "flag1": 1,
+      "type": "question",
+      "two": "10",
+      "one": "14"
+    },
+    "14": {
+      "type": "action",
+      "content": "Вернуть номер этажа",
+      "one": "10"
+    },
+    "15": {
+      "type": "action",
+      "content": "Вернуть null",
+      "one": "1"
+    },
+    "16": {
+      "content": "Нажата внутренняя кнопка",
+      "one": "7",
+      "type": "question",
+      "flag1": 1,
+      "two": "3"
+    }
+  },
+  "type": "drakon"
+}

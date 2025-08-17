@@ -1,0 +1,29 @@
+{
+  "items": {
+    "1": {
+      "type": "end"
+    },
+    "2": {
+      "type": "branch",
+      "one": "3",
+      "branchId": 0
+    },
+    "3": {
+      "type": "action",
+      "content": "не передавай в requestAnimationFrame замыкания",
+      "one": "4"
+    },
+    "4": {
+      "type": "action",
+      "content": "requestAnimationFrame(обновить сцену)",
+      "one": "5"
+    },
+    "5": {
+      "type": "action",
+      "content": "анимация запрошена = да",
+      "one": "1"
+    }
+  },
+  "type": "drakon",
+  "id": "Запросить анимацию.drakon"
+}

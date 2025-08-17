@@ -1,0 +1,48 @@
+{
+  "params": "аргумент: новая цель",
+  "items": {
+    "1": {
+      "type": "end"
+    },
+    "2": {
+      "type": "branch",
+      "one": "3",
+      "branchId": 0
+    },
+    "3": {
+      "type": "action",
+      "content": "цель = новая цель",
+      "one": "4"
+    },
+    "4": {
+      "content": "цель &gt; текущее значение",
+      "flag1": 1,
+      "type": "question",
+      "one": "5",
+      "two": "6"
+    },
+    "5": {
+      "type": "action",
+      "content": "состояние = повышение",
+      "one": "8"
+    },
+    "6": {
+      "content": "цель &lt; текущее значение",
+      "flag1": 1,
+      "type": "question",
+      "one": "7",
+      "two": "1"
+    },
+    "7": {
+      "type": "action",
+      "content": "состояние = понижение",
+      "one": "8"
+    },
+    "8": {
+      "type": "action",
+      "content": "анимация()",
+      "one": "1"
+    }
+  },
+  "type": "drakon"
+}
